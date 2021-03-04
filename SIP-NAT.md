@@ -16,6 +16,8 @@ Below is a list of different vendors with details about how to set up SIP NAT tr
 
 > If your network is configured with nested realms in order to separate signalling from media, make sure that the symmetric latching feature is enabled on the signaling realm.
 
+![Oracle Symmetric Latching][/images/oracle_symmetric_latching.png]
+
 ## Asterisk
 
 [Official Documentation](https://www.voip-info.org/asterisk-sip-nat/)
